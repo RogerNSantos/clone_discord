@@ -1,0 +1,110 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Open Sans" sans-serif;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.cabecalho{
+    padding: 4rem 4vw;
+    background-image: url(img/headerbg.png);
+    background-size: cover;
+    
+    background-position: 70%;
+    max-height: 506px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cabecalho h1{
+    font-family: "Open Sans", sans-serif;
+    color: #FFF;
+    font-size: 2rem;
+    width: 17rem;
+}
+
+.cabecalho p{
+    color: #FFF;
+    text-align: justify;
+    
+}
+
+.cabecalho button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 95%;
+    height: 2rem;
+    border-radius: 40px;
+    border: none;
+    font-weight: 600;
+    padding: 8px;
+    margin: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.cabecalho .baixar a{
+    color: #23272A;    
+}
+
+.cabecalho .navegador a{
+    color: #FFF;
+}
+
+.cabecalho .navegador{
+    color: #FFF;
+    background-color: #23272A;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    align-items: center;
+    padding: 0 4vw;
+    gap: 1rem;
+}
+
+
+img{
+    max-width: 90%;
+}
+
+.container .container_2{
+    background-color: #F6F6F6;
+}
+
+.container h2{
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    margin: 2.5rem;
+}
+
+.container p{
+    margin-bottom: 2.5rem;
+}
+
+.container .container_4{
+    background-color: #F6F6F6;
+}
+
+.container .container_4 h2{
+    font-family: "Luckiest Guy";
+    font-size: 2rem;    
+}
+
+.footer img{
+   margin-top: 10px;
+    max-width: 100%;
+    
+}
